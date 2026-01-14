@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "akgkhYZrzfg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\11yav\\OneDrive\\Masaüstü\\Yavuz\\Codes\\C#\\Calculator\\Calculator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\11yav\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.202\\microsoft.net.sdk.compilers.toolset.9.0.202.nupkg.sha512",
+    "C:\\Users\\11yav\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.14\\microsoft.windowsdesktop.app.ref.8.0.14.nupkg.sha512",
+    "C:\\Users\\11yav\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.14\\microsoft.netcore.app.ref.8.0.14.nupkg.sha512",
+    "C:\\Users\\11yav\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.14\\microsoft.aspnetcore.app.ref.8.0.14.nupkg.sha512",
+    "C:\\Users\\11yav\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.14\\microsoft.netcore.app.host.win-x64.8.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
